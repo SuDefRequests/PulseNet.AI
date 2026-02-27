@@ -12,8 +12,9 @@ def attack():
         except:
             pass
 
-print("🔥 Attack Started! Check your PulseNet Dashboard.")
-# Start with 10 threads (Codespaces might rate-limit if you use 50)
+print("Attack Started! Check your PulseNet Dashboard.")
+
+# Start with 10 threads, then increase
 count = 0 
 for i in range(50):
     threading.Thread(target=attack, daemon=True).start()
